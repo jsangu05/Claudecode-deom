@@ -1,0 +1,9 @@
+git pull 
+Changes have to be staged for the commit.
+git add .
+or
+git add file_name
+Now commit the staged files.
+git commit -m "commit_name"
+Push the changes.
+git push origin master
